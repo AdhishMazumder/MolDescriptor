@@ -215,7 +215,6 @@ If you use MolDescriptor in academic work, please cite the repository and the un
 - GitHub: [AdhishMazumder](https://github.com/AdhishMazumder)
 - Google Scholar: [Profile](https://scholar.google.com/citations?user=gkdwT58AAAAJ&hl=en)
 - ResearchGate: [Profile](https://www.researchgate.net/profile/Adhish-Mazumder-2)
-- Email: [adhish.mazumder@gmail.com](mailto:adhish.mazumder@gmail.com)
 
 ---
 
