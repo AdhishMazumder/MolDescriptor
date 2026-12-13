@@ -7,7 +7,6 @@
 [![RDKit](https://img.shields.io/badge/Cheminformatics-RDKit-2B7A78)](https://www.rdkit.org/)
 [![Analysis](https://img.shields.io/badge/Analysis-Molecular%20Descriptors-8A5CF6)](#features)
 [![License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
-[![Notebook validation](https://github.com/AdhishMazumder/MolDescriptor/actions/workflows/notebook-check.yml/badge.svg)](https://github.com/AdhishMazumder/MolDescriptor/actions/workflows/notebook-check.yml)
 
 MolDescriptor is a notebook-based cheminformatics project for calculating interpretable molecular properties from SMILES datasets, performing structure-aware quality control, exploring descriptor distributions and correlations, and visualising molecular chemical space.
 
